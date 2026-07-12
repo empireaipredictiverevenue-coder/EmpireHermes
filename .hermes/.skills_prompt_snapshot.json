@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "manifest": {
+    "productivity\\cavecrew\\SKILL.md": [
+      1783340404000000000,
+      4018
+    ],
+    "productivity\\caveman-commit\\SKILL.md": [
+      1783340404000000000,
+      2653
+    ],
+    "productivity\\caveman-compress\\SKILL.md": [
+      1783340404000000000,
+      4646
+    ],
+    "productivity\\caveman-help\\SKILL.md": [
+      1783340404000000000,
+      2363
+    ],
+    "productivity\\caveman-review\\SKILL.md": [
+      1783340404000000000,
+      2793
+    ],
+    "productivity\\caveman-stats\\SKILL.md": [
+      1783340404000000000,
+      617
+    ],
+    "productivity\\caveman\\SKILL.md": [
+      1783340404000000000,
+      5304
+    ],
+    "apple\\DESCRIPTION.md": [
+      1783338922000000000,
+      137
+    ],
+    "autonomous-ai-agents\\DESCRIPTION.md": [
+      1783338922000000000,
+      211
+    ],
+    "creative\\DESCRIPTION.md": [
+      1783338922000000000,
+      116
+    ],
+    "data-science\\DESCRIPTION.md": [
+      1783338926000000000,
+      137
+    ],
+    "email\\DESCRIPTION.md": [
+      1783338926000000000,
+      101
+    ],
+    "github\\DESCRIPTION.md": [
+      1783338926000000000,
+      167
+    ],
+    "media\\DESCRIPTION.md": [
+      1783338926000000000,
+      139
+    ],
+    "mlops\\DESCRIPTION.md": [
+      1783338926000000000,
+      162
+    ],
+    "mlops\\evaluation\\DESCRIPTION.md": [
+      1783338926000000000,
+      126
+    ],
+    "mlops\\inference\\DESCRIPTION.md": [
+      1783338928000000000,
+      161
+    ],
+    "mlops\\models\\DESCRIPTION.md": [
+      1783338928000000000,
+      253
+    ],
+    "note-taking\\DESCRIPTION.md": [
+      1783338928000000000,
+      146
+    ],
+    "productivity\\DESCRIPTION.md": [
+      1783338928000000000,
+      114
+    ],
+    "productivity\\ocr-and-documents\\DESCRIPTION.md": [
+      1783338928000000000,
+      147
+    ],
+    "research\\DESCRIPTION.md": [
+      1783338928000000000,
+      179
+    ],
+    "smart-home\\DESCRIPTION.md": [
+      1783338932000000000,
+      123
+    ],
+    "social-media\\DESCRIPTION.md": [
+      1783338932000000000,
+      151
+    ]
+  },
+  "skills": [
+    {
+      "skill_name": "cavecrew",
+      "category": "productivity",
+      "frontmatter_name": "cavecrew",
+      "description": "Decision guide for delegating to caveman-style subagents....",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "caveman-commit",
+      "category": "productivity",
+      "frontmatter_name": "caveman-commit",
+      "description": "Ultra-compressed commit message generator. Cuts noise fro...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "caveman-compress",
+      "category": "productivity",
+      "frontmatter_name": "caveman-compress",
+      "description": "Compress natural language memory files (CLAUDE.md, todos,...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "caveman-help",
+      "category": "productivity",
+      "frontmatter_name": "caveman-help",
+      "description": "Quick-reference card for all caveman modes, skills, and c...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "caveman-review",
+      "category": "productivity",
+      "frontmatter_name": "caveman-review",
+      "description": "Ultra-compressed code review comments. Cuts noise from PR...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "caveman-stats",
+      "category": "productivity",
+      "frontmatter_name": "caveman-stats",
+      "description": "Show real token usage and estimated savings for the curre...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    },
+    {
+      "skill_name": "caveman",
+      "category": "productivity",
+      "frontmatter_name": "caveman",
+      "description": "Ultra-compressed communication mode. Cuts output tokens 6...",
+      "platforms": [],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": []
+      }
+    }
+  ],
+  "category_descriptions": {
+    "autonomous-ai-agents": "Skills for spawning and orchestrating autonomous AI coding agents and multi-agent workflows — running independent agent processes, delegating tasks, and coordinating parallel workstreams.",
+    "creative": "Creative content generation — ASCII art, hand-drawn style diagrams, and visual design tools.",
+    "data-science": "Skills for data science workflows — interactive exploration, Jupyter notebooks, data analysis, and visualization.",
+    "email": "Skills for sending, receiving, searching, and managing email from the terminal.",
+    "github": "GitHub workflow skills for managing repositories, pull requests, code reviews, issues, and CI/CD pipelines using the gh CLI and git via terminal.",
+    "media": "Skills for working with media content — YouTube transcripts, GIF search, music generation, and audio visualization.",
+    "mlops": "Knowledge and Tools for Machine Learning Operations - tools and frameworks for training, fine-tuning, deploying, and optimizing ML/AI models",
+    "mlops/evaluation": "Model evaluation benchmarks, experiment tracking, data curation, tokenizers, and interpretability tools.",
+    "mlops/inference": "Model serving, quantization (GGUF/GPTQ), structured output, inference optimization, and model surgery tools for deploying and running LLMs.",
+    "mlops/models": "Specific model architectures and tools — image segmentation (Segment Anything / SAM) and audio generation (AudioCraft / MusicGen). Additional model skills (CLIP, Stable Diffusion, Whisper, LLaVA) are available as optional skills.",
+    "note-taking": "Note taking skills, to save information, assist with research, and collab on multi-session planning and information sharing.",
+    "productivity": "Skills for document creation, presentations, spreadsheets, and other productivity workflows.",
+    "productivity/ocr-and-documents": "Skills for extracting text from PDFs, scanned documents, images, and other file formats using OCR and document parsing tools.",
+    "research": "Skills for academic research, paper discovery, literature review, domain reconnaissance, market data, content monitoring, and scientific knowledge retrieval.",
+    "smart-home": "Skills for controlling smart home devices — lights, switches, sensors, and home automation systems.",
+    "social-media": "Skills for interacting with social platforms and social-media workflows — posting, reading, monitoring, and account operations."
+  }
+}

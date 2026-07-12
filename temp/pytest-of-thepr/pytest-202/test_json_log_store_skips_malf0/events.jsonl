@@ -1,0 +1,3 @@
+{"kind": "proposed", "change_id": "c1", "payload": {}, "occurred_at_wall": 1.0}
+not json
+{"kind": "applied", "change_id": "c1", "payload": {}, "occurred_at_wall": 2.0}

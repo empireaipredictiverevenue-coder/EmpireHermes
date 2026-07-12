@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+/* ===========================================================================
+   Empire OS Dashboard — global tokens
+   Visual language: Linear (dark canvas, indigo accent) + glassmorphism on
+   the dashboard tiles. Tailwind v4 reads @theme blocks as design tokens.
+   =========================================================================== */
+
+@theme {
+  /* Linear dark surfaces */
+  --color-ink-0: #010102;
+  --color-ink-50: #08090a;
+  --color-ink-100: #0f1011;
+  --color-ink-200: #191a1b;
+  --color-ink-300: #28282c;
+
+  /* Linear text */
+  --color-text-primary: #f7f8f8;
+  --color-text-secondary: #d0d6e0;
+  --color-text-tertiary: #8a8f98;
+  --color-text-quaternary: #62666d;
+
+  /* Brand */
+  --color-brand: #5e6ad2;
+  --color-brand-accent: #7170ff;
+  --color-brand-hover: #828fff;
+  --color-brand-security: #7a7fad;
+
+  /* Status */
+  --color-success: #27a644;
+  --color-success-bright: #10b981;
+
+  /* Star colors (splash only) */
+  --color-star-cold: #e6f0ff;
+  --color-star-warm: #ffd9a8;
+  --color-star-nova: #ffffff;
+
+  /* Fonts */
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Animations */
+  --animate-twinkle: twinkle 4s ease-in-out infinite;
+  --animate-drift: drift 30s ease-in-out infinite alternate;
+  --animate-pulse-glow: pulseGlow 3s ease-in-out infinite;
+
+  @keyframes twinkle {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+  @keyframes drift {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(20px, -15px, 0); }
+  }
+  @keyframes pulseGlow {
+    0%, 100% {
+      box-shadow: 0 0 30px rgba(94, 106, 210, 0.35),
+        0 0 60px rgba(94, 106, 210, 0.18);
+    }
+    50% {
+      box-shadow: 0 0 50px rgba(113, 112, 255, 0.6),
+        0 0 120px rgba(113, 112, 255, 0.3);
+    }
+  }
+}
+
+/* ============================================================================
+   Base layer
+   ============================================================================ */
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    background: var(--color-ink-50);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv01", "ss03";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Glassmorphism utility class — reusable across dashboard tiles */
+  .glass {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(20px) saturate(140%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-strong {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(40px) saturate(180%);
+    -webkit-backdrop-filter: blur(40px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .glass-brand {
+    background: linear-gradient(
+      135deg,
+      rgba(94, 106, 210, 0.15),
+      rgba(113, 112, 255, 0.08)
+    );
+    backdrop-filter: blur(30px) saturate(160%);
+    -webkit-backdrop-filter: blur(30px) saturate(160%);
+    border: 1px solid rgba(113, 112, 255, 0.3);
+  }
+
+  /* Constellation particle canvas — sits behind everything else */
+  .constellation {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(
+        ellipse at top,
+        rgba(94, 106, 210, 0.08),
+        transparent 60%
+      ),
+      radial-gradient(
+        ellipse at bottom,
+        rgba(113, 112, 255, 0.06),
+        transparent 60%
+      ),
+      var(--color-ink-0);
+  }
+
+  /* Above-canvas content */
+  .layer-content {
+    position: relative;
+    z-index: 10;
+  }
+
+  /* Reduced motion override — disable everything decorative */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "record": {
+    "platform": "youtube",
+    "channel": "empire_ai",
+    "title": "Audit me",
+    "body": "Audit body",
+    "tags": [
+      "foo"
+    ],
+    "media_path": null,
+    "scheduled_at": null,
+    "produced_at": "2026-07-07T12:57:31Z",
+    "content_hash": "7bc6abfb4caf9305"
+  },
+  "hook": {
+    "kind": "youtube_data_api_upload",
+    "snippet": {
+      "title": "Audit me",
+      "description": "Audit body",
+      "tags": [
+        "foo"
+      ]
+    },
+    "status": {
+      "privacyStatus": "unlisted",
+      "publishAt": null
+    },
+    "media_url": null
+  }
+}

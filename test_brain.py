@@ -1,0 +1,1 @@
+import os; from openai import OpenAI; client = OpenAI(api_key=os.getenv("MINIMAX_SK"), base_url="https://api.minimax.chat/v1"); completion = client.chat.completions.create(model="MiniMax-M3", messages=[{"role": "user", "content": "Empire AI is live. Confirm."}]); print(completion.choices[0].message.content)

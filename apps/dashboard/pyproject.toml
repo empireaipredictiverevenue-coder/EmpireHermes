@@ -1,0 +1,17 @@
+[project]
+name = "empire-dashboard"
+version = "0.1.0"
+description = "Empire OS v3 ops dashboard backend + frontend scaffold."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn[standard]>=0.32,<1",
+    "pydantic>=2.9,<3",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["empire_dashboard*"]

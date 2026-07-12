@@ -1,0 +1,15 @@
+{
+  "count": 1,
+  "intents": [
+    {
+      "settlement_id": "s1",
+      "seller_id": "seller-x",
+      "amount_cents": 25000,
+      "currency": "USD",
+      "niche": "roofing",
+      "amount_usdc_base_units": 250000000,
+      "memo": "si_settlements:s1"
+    }
+  ],
+  "operator_payout_pubkey": "OPERATOR1111111111111111111111111111111111"
+}

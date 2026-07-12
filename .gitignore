@@ -1,0 +1,11 @@
+﻿ollama-home/
+ollama-windows-amd64/
+tools/OllamaSetup.exe
+*.dll
+*.zip
+node_modules/
+__pycache__/
+venv/
+.git/
+.env
+*.log

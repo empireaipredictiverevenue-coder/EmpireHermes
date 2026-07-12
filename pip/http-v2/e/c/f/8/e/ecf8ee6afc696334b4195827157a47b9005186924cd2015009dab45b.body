@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: solana
+Version: 0.39.0
+License-File: LICENSE
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Programming Language :: Python :: 3.14
+Requires-Python: >=3.11
+Requires-Dist: aiolimiter>=1.1.0
+Requires-Dist: construct-typing<0.8.0,>=0.6.2
+Requires-Dist: httpx2[http2]>=2.4.0
+Requires-Dist: pydantic>=2.13.4
+Requires-Dist: solders<0.28,>=0.23
+Requires-Dist: typing-extensions>=4.5.0
+Requires-Dist: websockets>=14.0

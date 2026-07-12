@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.env
+.git/
+*.log
+*.zip
+*.exe

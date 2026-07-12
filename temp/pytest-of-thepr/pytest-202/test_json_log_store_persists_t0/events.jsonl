@@ -1,0 +1,2 @@
+{"change_id": "c1", "kind": "proposed", "occurred_at_wall": 1.0, "payload": {"x": 1}}
+{"change_id": "c1", "kind": "applied", "occurred_at_wall": 2.0, "payload": {"x": 2}}

@@ -1,0 +1,1 @@
+{"worker_pool_size": 4, "rooms": [{"lane_id": "roof.contractors.houston", "weight": 2.0, "score_fn": "length_weighted", "rate_cap_per_sec": 100.0, "max_concurrency": 2, "tenant_ids": [], "synthetic_intel": {"enabled": false}}, {"lane_id": "hvac.contractors.houston", "weight": 1.5, "score_fn": null, "tenant_ids": [], "synthetic_intel": {"enabled": false}}]}

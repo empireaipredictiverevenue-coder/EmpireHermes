@@ -1,0 +1,27 @@
+{
+  "intents": [
+    {
+      "intent_id": "1f6dc57b9307496193483f67041f38d5",
+      "settlement_id": "s1",
+      "match_log_id": "m1",
+      "niche": "roofing",
+      "from_pubkey_required": "operator-side contractor wallet (recorded at opt-in)",
+      "to_pubkey": "OPERATOR1111111111111111111111111111111111",
+      "amount": {
+        "value": 250.0,
+        "currency": "USDC",
+        "decimals": 6,
+        "base_units": 250000000
+      },
+      "memo": "si_settlements:s1",
+      "occurred_at": "2026-01-01T00:00:00",
+      "instructions_to_human": [
+        "Open TokenPocket (or Phantom).",
+        "Build a USDC transferChecked with the above fields.",
+        "Sign in TokenPocket. The transaction never leaves your browser.",
+        "POST the base64-encoded signed transaction to /admin/sweeps/broadcast."
+      ]
+    }
+  ],
+  "count": 1
+}
